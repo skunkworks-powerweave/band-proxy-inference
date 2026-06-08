@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "band-proxy-inference"
+version = "1.0.0"
+description = "Estimate a band from a direct metric or a proxy metric (with a reasoning chain), driven by caller-supplied band boundaries."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Tarun Bhasin" }]
+keywords = ["banding", "bucketing", "inference", "proxy", "estimation", "reasoning-chain", "fallback"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Libraries",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/band_proxy_inference"]
